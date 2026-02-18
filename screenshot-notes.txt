@@ -1,0 +1,13 @@
+Homepage screenshot review:
+- Dark ocean theme looks great with deep blue gradient
+- Crab pieces are rendering correctly - orange/coral for white, purple for black
+- Navigation bar with Crab Chess logo, Leaderboard and History buttons
+- Hero section with "Play Chess with Crab Pieces" headline
+- Create Game form with name input and orange CTA button
+- Piece showcase grid on the right showing all piece types
+- All SVG crab pieces are distinct and recognizable
+- Overall aesthetic is polished and cohesive
+
+Issues to fix:
+- The ChessBoard component renders pieces twice (duplicate rendering logic)
+- Need to fix the piece rendering in ChessBoard - remove the first empty-size render
